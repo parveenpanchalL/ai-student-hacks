@@ -1,0 +1,67 @@
+# AI Student Hacks - Git Ignore
+
+# Credentials & Tokens (NEVER COMMIT)
+config/youtube_credentials.json
+config/youtube_token.pickle
+config/*.json
+!config/niche_config.yaml
+
+# Output directories (generated content)
+output/scripts/*.json
+output/audio/*.wav
+output/audio/*.mp3
+output/audio/*_meta.json
+output/video/*.mp4
+output/video/*_upload_result.json
+output/logs/*.json
+output/thumbnails/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary
+tmp/
+temp/
+*.tmp
+
+# Ollama (if running locally)
+.ollama/
+
+# Piper models (downloaded separately)
+~/.local/share/piper/voices/*.onnx
+
+# Assets (large files)
+assets/music/*.mp3
+assets/music/*.wav
+assets/templates/*.mp4
+
+# MoviePy temp files
+*TEMP_MPY*

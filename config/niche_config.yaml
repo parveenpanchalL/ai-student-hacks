@@ -1,0 +1,185 @@
+# AI Student Hacks - Niche Configuration
+# Customize this file for your sub-niche
+
+niche:
+  name: "AI for Students"
+  tagline: "Study Smarter, Not Harder"
+  target_audience: "College & high school students"
+  tone: "energetic, practical, relatable, zero-fluff"
+
+# Keywords for topic discovery & SEO
+keywords:
+  primary:
+    - "AI tools for students"
+    - "study with AI"
+    - "free AI tools"
+    - "AI productivity"
+    - "student life hacks"
+  secondary:
+    - "ChatGPT for students"
+    - "Perplexity AI"
+    - "Notion AI"
+    - "AI note taking"
+    - "AI research assistant"
+    - "essay writing AI"
+    - "homework helper AI"
+  negative:
+    - "cheating"
+    - "plagiarism"
+    - "get rich quick"
+    - "make money online"
+
+# Content pillars (rotate through these)
+pillars:
+  - id: "tool_demo"
+    name: "Tool Demo"
+    weight: 30
+    template: "tool_demo"
+    hooks:
+      - "This Free AI Reads 100-Page PDFs in Seconds"
+      - "I Found an AI That Actually Understands Your Textbook"
+      - "Stop Manually Summarizing — Use This Instead"
+  - id: "comparison"
+    name: "Head-to-Head Comparison"
+    weight: 25
+    template: "comparison"
+    hooks:
+      - "Perplexity vs ChatGPT vs Claude for Research"
+      - "Notion vs Obsidian vs RemNote with AI"
+      - "Free vs Paid: Best AI Note Takers Tested"
+  - id: "workflow"
+    name: "Complete Workflow"
+    weight: 20
+    template: "workflow"
+    hooks:
+      - "My Entire AI Study System (Zero Cost)"
+      - "How I Take Notes 10x Faster with AI"
+      - "Automate Your Literature Review in 5 Minutes"
+  - id: "experiment"
+    name: "Experiment/Challenge"
+    weight: 15
+    template: "experiment"
+    hooks:
+      - "I Let AI Take My Final Exam — Here's What Happened"
+      - "Can AI Write a Passing Essay in 3 Minutes?"
+      - "I Used Only AI for a Week — My Grades Changed"
+  - id: "budget"
+    name: "Budget Alternatives"
+    weight: 10
+    template: "budget"
+    hooks:
+      - "Free Alternative to [Expensive Tool] — Student Edition"
+      - "Don't Pay $20/mo — Use This Free AI Instead"
+      - "My $0 AI Stack vs $100/mo Stack"
+
+# Video specs per platform
+platforms:
+  youtube_shorts:
+    max_duration: 60
+    aspect_ratio: "9:16"
+    resolution: "1080x1920"
+    fps: 30
+    upload_limit_per_day: 10
+  youtube_longform:
+    max_duration: 600
+    aspect_ratio: "16:9"
+    resolution: "1920x1080"
+    fps: 30
+    upload_limit_per_day: 6
+  instagram_reels:
+    max_duration: 90
+    aspect_ratio: "9:16"
+    resolution: "1080x1920"
+    fps: 30
+    upload_limit_per_day: 25
+
+# TTS settings
+tts:
+  engine: "piper"  # piper, coqui, bark
+  piper:
+    model: "en_US-lessac-medium"  # Fast, clear, good for narration
+    speed: 1.1
+    noise_scale: 0.667
+    length_scale: 1.0
+  voice_profile: "energetic_student"  # Customizable per pillar
+
+# Video assembly
+video:
+  intro_duration: 3
+  outro_duration: 4
+  caption_style:
+    font: "assets/fonts/Inter-Bold.ttf"
+    font_size: 72
+    color: "#FFFFFF"
+    stroke_color: "#000000"
+    stroke_width: 3
+    position: "bottom_center"
+    max_chars_per_line: 32
+  b_roll_sources:
+    - "pexels"
+    - "pixabay"
+    - "screen_record"
+  background_music:
+    enabled: true
+    volume: 0.15
+    genre: "lofi_upbeat"
+  transitions:
+    - "fade"
+    - "slide"
+    - "zoom"
+
+# Thumbnail settings
+thumbnail:
+  style: "split_screen"  # split_screen, before_after, text_heavy, minimal
+  text_font: "assets/fonts/Inter-ExtraBold.ttf"
+  background: "gradient"  # gradient, solid, image
+  elements:
+    - "tool_logo"
+    - "shocked_face"  # Optional: AI-generated reaction face
+    - "arrow"
+    - "big_number"
+
+# Scheduling
+schedule:
+  research_hour: 6  # UTC
+  generate_hour: 7
+  upload_shorts_hour: 8
+  upload_longform_hour: 14
+  timezone: "UTC"
+  days_per_week: 7
+  shorts_per_day: 2
+  longform_per_week: 3
+
+# Affiliate / monetization
+monetization:
+  enabled: true
+  links:
+    - name: "Notion"
+      url: "https://notion.so/?ref=YOUR_CODE"
+      trigger_keywords: ["notion", "notes", "organize"]
+    - name: "Perplexity Pro"
+      url: "https://perplexity.ai/pro?ref=YOUR_CODE"
+      trigger_keywords: ["perplexity", "research", "search"]
+    - name: "Cursor"
+      url: "https://cursor.sh/?ref=YOUR_CODE"
+      trigger_keywords: ["cursor", "coding", "programming"]
+    - name: "Grammarly"
+      url: "https://grammarly.com/?ref=YOUR_CODE"
+      trigger_keywords: ["grammar", "writing", "essay"]
+
+# Quality gates (must pass to upload)
+quality_gates:
+  min_script_words: 150
+  max_script_words: 1200
+  min_audio_duration: 30
+  max_audio_duration: 55
+  required_segments:
+    - "hook"
+    - "value"
+    - "demo"
+    - "cta"
+  banned_phrases:
+    - "in this video"
+    - "subscribe now"
+    - "link in description"
+    - "smash that like button"
