@@ -31,7 +31,6 @@ on:
 
 env:
   PYTHON_VERSION: '3.11'
-  PIP_CACHE_DIR: ${{ runner.temp }}/pip-cache
 
 jobs:
   research:
